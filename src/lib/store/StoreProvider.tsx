@@ -3,7 +3,7 @@
 import {
   createContext,
   useContext,
-  useRef,
+  useState,
   type ReactNode,
 } from "react";
 import { useStore } from "zustand";
@@ -14,12 +14,9 @@ type StoreApi = ReturnType<typeof createUiStore>;
 const StoreContext = createContext<StoreApi | undefined>(undefined);
 
 export function StoreProvider({ children }: { children: ReactNode }) {
-  const storeRef = useRef<StoreApi | undefined>(undefined);
-  if (storeRef.current === undefined) {
-    storeRef.current = createUiStore();
-  }
+  const [store] = useState<StoreApi>(createUiStore);
   return (
-    <StoreContext.Provider value={storeRef.current}>
+    <StoreContext.Provider value={store}>
       {children}
     </StoreContext.Provider>
   );
