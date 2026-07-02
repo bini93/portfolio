@@ -188,7 +188,7 @@ const en: Dictionary = {
                 company: "Intelligent Data Analytics GmbH & Co. KG",
                 period: "05/2018 – 03/2020",
                 description:
-                    "Built a web application to visually display data from multiple sources via configurable dashboards. Simultaneously developed an internal React framework to simplify HTTP requests and REST API integrations.",
+                    "Built a web application to visually display data from multiple sources via configurable dashboards. Simultaneously developed an internal React framework to simplify HTTP requests and REST API integrations. Additionally provided Grafana support: implementing new panels and legacy bugfixes for various client projects.",
                 tags: [
                     "JavaScript",
                     "TypeScript",
@@ -203,6 +203,9 @@ const en: Dictionary = {
                     "Lerna",
                     "Jest",
                     "Docker",
+                    "Go",
+                    "AngularJS",
+                    "Grafana",
                 ],
             },
         ],
@@ -238,14 +241,14 @@ const en: Dictionary = {
                 role: "Junior Frontend Developer",
                 company: "Intelligent Data Analytics GmbH & Co. KG",
                 description:
-                    "Development of an internal React framework and a web application for visualising data from multiple sources.",
+                    "Development of an internal React framework and a web application for visualising data from multiple sources. Additionally provided Grafana support: implementing new panels and legacy bugfixes for various client projects.",
             },
             {
                 period: "12/2015 – 04/2018",
-                role: "Web Developer",
+                role: "Working Student Web Development",
                 company: "Internetagentur Signalfeuer",
                 description:
-                    "Development and support of client projects, implementation of dashboards and Grafana support for various projects.",
+                    "Development and maintenance of client websites using ModX and WordPress.",
             },
         ],
     },
