@@ -18,16 +18,16 @@ export function About({ dict }: AboutProps) {
       className="py-24 px-4 sm:px-6 lg:px-8"
     >
       <div className="max-w-6xl mx-auto">
+        <h2 className="font-heading font-bold text-3xl sm:text-4xl text-text-primary mb-8">
+          <span className="text-accent font-mono text-sm block mb-2 tracking-widest uppercase">
+            02.
+          </span>
+          {dict.heading}
+        </h2>
+
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
           {/* Text */}
           <div>
-            <h2 className="font-heading font-bold text-3xl sm:text-4xl text-text-primary mb-8">
-              <span className="text-accent font-mono text-sm block mb-2 tracking-widest uppercase">
-                02.
-              </span>
-              {dict.heading}
-            </h2>
-
             <div className="space-y-4 text-text-secondary leading-relaxed">
               <p>{dict.paragraph1}</p>
               <p>{dict.paragraph2}</p>
