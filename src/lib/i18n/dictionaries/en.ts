@@ -15,7 +15,7 @@ const en: Dictionary = {
         name: "Biniam Tessema",
         title: "Senior Frontend Developer & DevOps/Cloud Engineer",
         tagline:
-            "I build performant, accessible web applications using the modern React ecosystem — from UI architecture to production deployment.",
+            "I build scalable web applications and cloud infrastructure on AWS — from UI architecture and CI/CD automation to production deployment.",
         cta: "Learn more about me",
         imageAlt: "Portrait photo of Endashaw Biniam Tessema",
     },
@@ -23,9 +23,9 @@ const en: Dictionary = {
     about: {
         heading: "About Me",
         paragraph1:
-            "As a Frontend Developer and DevOps/Cloud Engineer at ion2s, my focus is on building complex web applications — far beyond pure UI/UX aspects. I bring deep expertise across the entire React ecosystem, combining technical architecture with user-centred design.",
+            "As Senior Frontend Developer and Cloud & DevOps Engineer at ion2s, I combine deep frontend expertise with modern cloud infrastructure on AWS. I am responsible for complex web applications built with React and Remix as well as scalable AWS infrastructures using Terraform, Terragrunt and OpenTofu — automated via Kubernetes, ArgoCD and GitOps workflows. I ensure comprehensive observability of the entire system using OpenTelemetry.",
         paragraph2:
-            "Previously, I worked as a Software Developer at Weber Maschinenbau, developing HMI applications for cutting and packaging machines in the food industry.",
+            "Previously, I worked as a Software Developer at Weber Maschinenbau, where I developed HMI applications for cutting and packaging machines in the IoT and embedded space, including real-time dashboards displaying live machine data in production-critical environments.",
         location: "Hamburg",
         locationLabel: "Location",
         emailLabel: "Email",
@@ -98,6 +98,8 @@ const en: Dictionary = {
                     "AWS CDK",
                     "CloudFront / S3",
                     "Terraform",
+                    "Terragrunt",
+                    "OpenTofu",
                     "ArgoCD",
                     "OpenTelemetry",
                     "Prometheus",
@@ -124,7 +126,7 @@ const en: Dictionary = {
                 company: "ion2s",
                 period: "02/2024 – present",
                 description:
-                    "Greenfield rebuild of a major internet service provider's web shop. Replaced the legacy CMS with Contentful (headless CMS) and introduced an improved checkout flow. Responsible for frontend architecture, CI/CD pipeline and cloud infrastructure on AWS.",
+                    "Greenfield rebuild of a major internet service provider's web shop. Replaced the legacy CMS with Contentful (headless CMS) and introduced an improved checkout flow. Responsible for frontend architecture, cloud infrastructure on AWS using Terraform, Terragrunt and OpenTofu, and GitOps automation via Kubernetes and ArgoCD.",
                 tags: [
                     "TypeScript",
                     "React",
@@ -140,6 +142,7 @@ const en: Dictionary = {
                     "Axios",
                     "JWT",
                     "Contentful",
+                    "Rust",
                     "REST",
                     "SOAP",
                     "GraphQL",
@@ -151,6 +154,8 @@ const en: Dictionary = {
                     "AWS",
                     "ArgoCD",
                     "Terraform",
+                    "Terragrunt",
+                    "OpenTofu",
                 ],
             },
             {
@@ -208,8 +213,15 @@ const en: Dictionary = {
         presentLabel: "present",
         entries: [
             {
+                period: "12/2025 – present",
+                role: "Cloud & DevOps Engineer",
+                company: "ion2s",
+                description:
+                    "Design and provisioning of scalable AWS infrastructures using Terraform, Terragrunt and OpenTofu. Established automated GitOps workflows via Kubernetes and ArgoCD. End-to-end system observability through OpenTelemetry.",
+            },
+            {
                 period: "02/2024 – present",
-                role: "Frontend Developer & DevOps/Cloud Engineer",
+                role: "Senior Frontend Developer",
                 company: "ion2s",
                 description:
                     "Relaunch of a major internet service provider's web shop using React, Remix, TypeScript, Contentful and Chakra UI. Responsible for frontend architecture, component development and CI/CD pipeline.",
