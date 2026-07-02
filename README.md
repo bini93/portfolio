@@ -2,7 +2,7 @@
 
 Personal portfolio website built with Next.js (App Router), React 19, TypeScript, and Tailwind CSS. Available in German and English.
 
-**Live:** [biniam.dev](https://biniam.dev) <!-- update once deployed -->
+**Live:** [biniam-tessema.de](https://biniam-tessema.de)
 
 ## Tech Stack
 
