@@ -1,3 +1,5 @@
+import Image from "next/image";
+import profileImage2 from "@/assets/DSC08841-2.jpg";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
 import type { AboutDict } from "@/types/dictionary";
 
@@ -35,7 +37,18 @@ export function About({ dict }: AboutProps) {
           </div>
 
           {/* Info Card */}
-          <div className="bg-surface rounded-xl border border-border p-6 sm:p-8">
+          <div className="bg-surface rounded-xl border border-border overflow-hidden">
+            {/* Photo */}
+            <div className="relative w-full aspect-[4/3] overflow-hidden">
+              <Image
+                src={profileImage2}
+                alt="Porträtfoto von Endashaw Biniam Tessema"
+                fill
+                className="object-cover object-top"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
+            </div>
+            <div className="p-6 sm:p-8">
             <dl className="space-y-4">
               {infoItems.map(({ label, value, isEmail }) => (
                 <div key={label} className="flex flex-col gap-1">
@@ -60,6 +73,7 @@ export function About({ dict }: AboutProps) {
                 </div>
               ))}
             </dl>
+            </div>
           </div>
         </div>
       </div>
