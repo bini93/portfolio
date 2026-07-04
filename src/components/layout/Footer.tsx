@@ -37,7 +37,7 @@ export function Footer({ footerDict, locale }: FooterProps) {
           </nav>
 
           {/* Copyright + Tagline */}
-          <p className="text-text-secondary/60">
+          <p className="text-text-secondary/80">
             © {currentYear} {footerDict.copyright} · {footerDict.tagline}
           </p>
         </div>

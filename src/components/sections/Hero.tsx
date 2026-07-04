@@ -62,6 +62,7 @@ export function Hero({ dict }: HeroProps) {
                   bg-clip-text text-transparent
                   bg-[length:200%_auto] animate-[shimmer_4s_linear_infinite]
                 "
+                style={{ backgroundPosition: "var(--shimmer-x) center" }}
               >
                 {dict.name}
               </span>
@@ -90,7 +91,7 @@ export function Hero({ dict }: HeroProps) {
                 className="
                   inline-flex items-center gap-2
                   min-h-[44px] px-6 py-2.5
-                  bg-accent hover:bg-accent-hover
+                  bg-accent-hover hover:bg-[#1d4ed8]
                   text-white font-medium rounded-lg
                   transition-colors duration-200
                   focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2

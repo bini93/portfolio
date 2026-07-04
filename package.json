@@ -19,6 +19,12 @@
             "bash -c 'tsc --noEmit'"
         ]
     },
+    "browserslist": [
+        "last 2 Chrome versions",
+        "last 2 Edge versions",
+        "last 2 Firefox versions",
+        "last 2 Safari versions"
+    ],
     "dependencies": {
         "focus-trap-react": "^12.0.3",
         "framer-motion": "^12.42.2",

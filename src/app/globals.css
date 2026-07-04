@@ -7,7 +7,7 @@
   --color-accent: #3B82F6;
   --color-accent-hover: #2563EB;
   --color-text-primary: #F3F4F6;
-  --color-text-secondary: #9CA3AF;
+  --color-text-secondary: #B0B7C3;
   --color-border: #2D3748;
 
   --font-heading: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
@@ -65,8 +65,15 @@ body {
   }
 }
 
+/* Registered custom property for GPU-compositable shimmer animation */
+@property --shimmer-x {
+  syntax: '<percentage>';
+  initial-value: 0%;
+  inherits: false;
+}
+
 /* Gradient text shimmer animation */
 @keyframes shimmer {
-  0%   { background-position: 0% center; }
-  100% { background-position: 200% center; }
+  0%   { --shimmer-x: 0%; }
+  100% { --shimmer-x: 200%; }
 }

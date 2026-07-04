@@ -48,7 +48,7 @@ export default function LocaleNotFound() {
         className="
           inline-flex items-center gap-2
           min-h-[44px] px-6 py-2.5
-          bg-accent hover:bg-accent-hover text-white
+          bg-accent-hover hover:bg-[#1d4ed8] text-white
           font-medium rounded-lg
           transition-colors duration-200
         "

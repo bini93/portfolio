@@ -49,7 +49,7 @@ export default async function HomePage({
                         className="
                           inline-flex items-center gap-2.5
                           min-h-[44px] px-8 py-3
-                          bg-accent hover:bg-accent/90
+                          bg-accent-hover hover:bg-[#1d4ed8]
                           text-white font-medium rounded-lg
                           transition-colors duration-200
                           text-base

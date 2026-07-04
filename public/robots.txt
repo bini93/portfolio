@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://biniam-tessema.de/sitemap.xml
