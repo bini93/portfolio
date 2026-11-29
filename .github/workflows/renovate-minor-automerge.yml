@@ -1,0 +1,41 @@
+name: Renovate minor automerge
+
+on:
+  pull_request:
+    types: [opened, synchronize, labeled, edited]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  minor:
+    name: Automerge minor without breaking changes
+    runs-on: ubuntu-latest
+    if: github.actor == 'renovate[bot]' && contains(github.event.pull_request.labels.*.name, 'minor')
+
+    steps:
+      - name: Check release notes for breaking changes
+        id: check
+        env:
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          if printf '%s' "$BODY" | grep -qiE 'breaking([ -]change)?|⚠'; then
+            echo "breaking=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "breaking=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Enable auto-merge
+        if: steps.check.outputs.breaking == 'false'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+        run: gh pr merge --auto --squash "$PR_URL"
+
+      - name: Label for manual review
+        if: steps.check.outputs.breaking == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+        run: gh pr edit "$PR_URL" --add-label "breaking-changes"
