@@ -88,6 +88,10 @@ const en: Dictionary = {
                     "Axios",
                     "rxjs",
                     "Lerna",
+                    "Playwright",
+                    "SonarQube",
+                    "Claude Code",
+                    "GitHub Copilot",
                 ],
             },
             {
@@ -108,6 +112,7 @@ const en: Dictionary = {
                     "OpenTelemetry",
                     "Prometheus",
                     "Grafana",
+                    "GitLab CI",
                 ],
             },
             {
@@ -126,6 +131,29 @@ const en: Dictionary = {
         items: [
             {
                 number: "01",
+                title: "Frontend & Web Service Development",
+                company: "HanseMerkur",
+                period: "09/2026 – present",
+                description:
+                    "Continued development of the existing frontend application using Angular, plus maintenance and further development of the related web services and web interfaces using Java and Spring Boot on Oracle databases. Quality assurance with Playwright and SonarQube, build and deployment pipelines via GitLab CI.",
+                tags: [
+                    "TypeScript",
+                    "Angular",
+                    "rxjs",
+                    "Java",
+                    "Spring Boot",
+                    "Oracle",
+                    "REST",
+                    "Directus",
+                    "Playwright",
+                    "SonarQube",
+                    "GitLab CI",
+                    "Claude Code",
+                    "GitHub Copilot",
+                ],
+            },
+            {
+                number: "02",
                 title: "Website / Web Shop Relaunch",
                 company: "ion2s",
                 period: "02/2024 – 08/2026",
@@ -163,7 +191,7 @@ const en: Dictionary = {
                 ],
             },
             {
-                number: "02",
+                number: "03",
                 title: "HMI for Cutting & Packaging Machines",
                 company: "Weber Maschinenbau",
                 period: "04/2020 – 01/2024",
@@ -187,7 +215,7 @@ const en: Dictionary = {
                 ],
             },
             {
-                number: "03",
+                number: "04",
                 title: "Data Visualisation Web Application",
                 company: "Intelligent Data Analytics GmbH & Co. KG",
                 period: "05/2018 – 03/2020",
