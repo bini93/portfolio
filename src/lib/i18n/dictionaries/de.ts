@@ -23,9 +23,9 @@ const de: Dictionary = {
     about: {
         heading: "Über mich",
         paragraph1:
-            "Als Senior Frontend-Entwickler und Cloud & DevOps Engineer bei ion2s verbinde ich tiefgehendes Frontend-Wissen mit moderner Cloud-Infrastruktur auf AWS. Ich verantworte komplexe Webanwendungen auf Basis von React und Remix sowie skalierbare AWS-Infrastrukturen mit Terraform, Terragrunt und OpenTofu — automatisiert über Kubernetes, ArgoCD und GitOps-Workflows. Dank OpenTelemetry sorge ich für ein lückenloses Monitoring des Gesamtsystems.",
+            "Als Senior Frontend-Entwickler bei der HanseMerkur entwickle ich Frontend-Features der bestehenden Frontend-Anwendung weiter und übernehme Wartung und Weiterentwicklung der Webservices und Webschnittstellen. Zuvor habe ich bei ion2s komplexe Webanwendungen mit React und Remix sowie skalierbare AWS-Infrastrukturen mit Terraform, Terragrunt und OpenTofu verantwortet — automatisiert über Kubernetes, ArgoCD und GitOps-Workflows.",
         paragraph2:
-            "Zuvor war ich als Software-Entwickler bei Weber Maschinenbau tätig, wo ich in produktionskritischen Umgebungen HMI-Anwendungen für Schneid- und Verpackungsmaschinen im IoT- und Embedded-Bereich entwickelt sowie Echtzeit-Dashboards zur Darstellung von Maschinendaten konzipiert habe.",
+            "Davor war ich als Software-Entwickler bei Weber Maschinenbau tätig, wo ich in produktionskritischen Umgebungen HMI-Anwendungen für Schneid- und Verpackungsmaschinen im IoT- und Embedded-Bereich entwickelt sowie Echtzeit-Dashboards zur Darstellung von Maschinendaten konzipiert habe.",
         location: "Hamburg",
         locationLabel: "Standort",
         emailLabel: "E-Mail",
@@ -40,6 +40,7 @@ const de: Dictionary = {
                 label: "Frontend",
                 skills: [
                     "React",
+                    "Angular",
                     "TypeScript",
                     "JavaScript",
                     "Next.js",
@@ -63,8 +64,11 @@ const de: Dictionary = {
                 skills: [
                     "Node.js",
                     "Express.js",
+                    "Java",
+                    "Spring Boot",
                     "Django",
                     "PostgreSQL",
+                    "Oracle",
                     "REST",
                     "GraphQL",
                     "SOAP",
@@ -108,11 +112,11 @@ const de: Dictionary = {
             },
             {
                 label: "CMS",
-                skills: ["WordPress", "MODX", "Contentful"],
+                skills: ["WordPress", "MODX", "Contentful", "Directus"],
             },
             {
                 label: "Sprachen",
-                skills: ["JavaScript", "Python", "Go", "SQL", "PHP"],
+                skills: ["JavaScript", "Java", "Python", "Go", "SQL", "PHP"],
             },
         ],
     },
@@ -124,7 +128,7 @@ const de: Dictionary = {
                 number: "01",
                 title: "Website / Webshop Relaunch",
                 company: "ion2s",
-                period: "02/2024 – heute",
+                period: "02/2024 – 08/2026",
                 description:
                     "Neuentwicklung des Webshops eines großen Internetdienstleisters. Ablösung des veralteten CMS durch Contentful (Headless CMS) und Einführung eines verbesserten Checkout-Prozesses. Verantwortlich für Frontend-Architektur, Cloud-Infrastruktur auf AWS mit Terraform, Terragrunt und OpenTofu sowie GitOps-Automatisierung über Kubernetes und ArgoCD.",
                 tags: [
@@ -216,14 +220,21 @@ const de: Dictionary = {
         presentLabel: "heute",
         entries: [
             {
-                period: "12/2025 – heute",
+                period: "09/2026 – heute",
+                role: "Senior Frontend-Entwickler",
+                company: "HanseMerkur",
+                description:
+                    "Weiterentwicklung von Frontend-Features der bestehenden Frontend-Anwendung mit Angular. Wartung und Weiterentwicklung der Webservices und Webschnittstellen mit Java und Spring Boot auf Oracle-Datenbanken.",
+            },
+            {
+                period: "12/2025 – 08/2026",
                 role: "Cloud & DevOps Engineer",
                 company: "ion2s",
                 description:
                     "Konzeption und Bereitstellung skalierbarer AWS-Infrastrukturen mittels Terraform, Terragrunt und OpenTofu. Etablierung automatisierter GitOps-Workflows über Kubernetes und ArgoCD. Ganzheitliches Monitoring des Gesamtsystems mit OpenTelemetry.",
             },
             {
-                period: "02/2024 – heute",
+                period: "02/2024 – 08/2026",
                 role: "Senior Frontend-Entwickler",
                 company: "ion2s",
                 description:

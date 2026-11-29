@@ -23,7 +23,7 @@ const en: Dictionary = {
     about: {
         heading: "About Me",
         paragraph1:
-            "As Senior Frontend Developer and Cloud & DevOps Engineer at ion2s, I combine deep frontend expertise with modern cloud infrastructure on AWS. I am responsible for complex web applications built with React and Remix as well as scalable AWS infrastructures using Terraform, Terragrunt and OpenTofu — automated via Kubernetes, ArgoCD and GitOps workflows. I ensure comprehensive observability of the entire system using OpenTelemetry.",
+            "As Senior Frontend Developer at HanseMerkur, I continue developing frontend features of the existing frontend application and maintain and extend the web services and web interfaces. Previously at ion2s, I was responsible for complex web applications built with React and Remix as well as scalable AWS infrastructures using Terraform, Terragrunt and OpenTofu — automated via Kubernetes, ArgoCD and GitOps workflows.",
         paragraph2:
             "Previously, I worked as a Software Developer at Weber Maschinenbau, where I developed HMI applications for cutting and packaging machines in the IoT and embedded space, including real-time dashboards displaying live machine data in production-critical environments.",
         location: "Hamburg",
@@ -40,6 +40,7 @@ const en: Dictionary = {
                 label: "Frontend",
                 skills: [
                     "React",
+                    "Angular",
                     "TypeScript",
                     "JavaScript",
                     "Next.js",
@@ -63,8 +64,11 @@ const en: Dictionary = {
                 skills: [
                     "Node.js",
                     "Express.js",
+                    "Java",
+                    "Spring Boot",
                     "Django",
                     "PostgreSQL",
+                    "Oracle",
                     "REST",
                     "GraphQL",
                     "SOAP",
@@ -108,11 +112,11 @@ const en: Dictionary = {
             },
             {
                 label: "CMS",
-                skills: ["WordPress", "MODX", "Contentful"],
+                skills: ["WordPress", "MODX", "Contentful", "Directus"],
             },
             {
                 label: "Languages",
-                skills: ["JavaScript", "Python", "Go", "SQL", "PHP"],
+                skills: ["JavaScript", "Java", "Python", "Go", "SQL", "PHP"],
             },
         ],
     },
@@ -124,7 +128,7 @@ const en: Dictionary = {
                 number: "01",
                 title: "Website / Web Shop Relaunch",
                 company: "ion2s",
-                period: "02/2024 – present",
+                period: "02/2024 – 08/2026",
                 description:
                     "Greenfield rebuild of a major internet service provider's web shop. Replaced the legacy CMS with Contentful (headless CMS) and introduced an improved checkout flow. Responsible for frontend architecture, cloud infrastructure on AWS using Terraform, Terragrunt and OpenTofu, and GitOps automation via Kubernetes and ArgoCD.",
                 tags: [
@@ -216,14 +220,21 @@ const en: Dictionary = {
         presentLabel: "present",
         entries: [
             {
-                period: "12/2025 – present",
+                period: "09/2026 – present",
+                role: "Senior Frontend Developer",
+                company: "HanseMerkur",
+                description:
+                    "Continued development of frontend features of the existing frontend application using Angular. Maintenance and further development of web services and web interfaces using Java and Spring Boot on Oracle databases.",
+            },
+            {
+                period: "12/2025 – 08/2026",
                 role: "Cloud & DevOps Engineer",
                 company: "ion2s",
                 description:
                     "Design and provisioning of scalable AWS infrastructures using Terraform, Terragrunt and OpenTofu. Established automated GitOps workflows via Kubernetes and ArgoCD. End-to-end system observability through OpenTelemetry.",
             },
             {
-                period: "02/2024 – present",
+                period: "02/2024 – 08/2026",
                 role: "Senior Frontend Developer",
                 company: "ion2s",
                 description:

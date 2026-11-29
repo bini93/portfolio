@@ -31,6 +31,7 @@ const TECH_ICONS: Record<string, string> = {
     "Next.js": "https://cdn.simpleicons.org/nextdotjs/FFFFFF",
     Remix: "https://cdn.simpleicons.org/remix/FFFFFF",
     Redux: "https://cdn.simpleicons.org/redux/764ABC",
+    Angular: "https://cdn.simpleicons.org/angular/DD0031",
     AngularJS: "https://cdn.simpleicons.org/angularjs/E23237",
     Electron: "https://cdn.simpleicons.org/electron/47848F",
     "Chakra UI": "https://cdn.simpleicons.org/chakraui/319795",
@@ -46,6 +47,9 @@ const TECH_ICONS: Record<string, string> = {
     "Express.js": "https://cdn.simpleicons.org/express/FFFFFF",
     Django: "https://cdn.simpleicons.org/django/44B78B",
     PostgreSQL: "https://cdn.simpleicons.org/postgresql/4169E1",
+    Java: "https://cdn.simpleicons.org/openjdk/FFFFFF",
+    "Spring Boot": "https://cdn.simpleicons.org/springboot/6DB33F",
+    Oracle: "https://cdn.simpleicons.org/oracle/F80000",
     GraphQL: "https://cdn.simpleicons.org/graphql/E10098",
     JWT: "https://cdn.simpleicons.org/jsonwebtokens/FFFFFF",
     // Testing & Tools
@@ -73,6 +77,7 @@ const TECH_ICONS: Record<string, string> = {
     Helm: "https://cdn.simpleicons.org/helm/0F1689",
     // CMS
     WordPress: "https://cdn.simpleicons.org/wordpress/21759B",
+    Directus: "https://cdn.simpleicons.org/directus/6644FF",
     Contentful: "https://cdn.simpleicons.org/contentful/2478CC",
     // Languages
     Python: "https://cdn.simpleicons.org/python/3776AB",
