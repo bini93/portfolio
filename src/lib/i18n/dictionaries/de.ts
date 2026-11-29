@@ -149,7 +149,6 @@ const de: Dictionary = {
                     "SonarQube",
                     "GitLab CI",
                     "Claude Code",
-                    "GitHub Copilot",
                 ],
             },
             {
