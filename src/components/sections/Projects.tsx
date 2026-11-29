@@ -90,6 +90,7 @@ export function Projects({ dict }: ProjectsProps) {
             flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth
             -mx-4 px-4 sm:mx-0 sm:px-0 py-2 pb-4
             [scrollbar-width:none] [&::-webkit-scrollbar]:hidden
+            [&>article:first-child]:ml-auto [&>article:last-child]:mr-auto
           "
         >
           {dict.items.map((project) => (
