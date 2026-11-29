@@ -128,6 +128,8 @@ const en: Dictionary = {
 
     projects: {
         heading: "Projects",
+        previous: "Previous projects",
+        next: "Next projects",
         items: [
             {
                 number: "01",

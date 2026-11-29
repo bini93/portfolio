@@ -61,6 +61,8 @@ export interface ProjectItem {
 
 export interface ProjectsDict {
     heading: string;
+    previous: string;
+    next: string;
     items: ProjectItem[];
 }
 
