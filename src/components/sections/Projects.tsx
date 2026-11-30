@@ -47,6 +47,49 @@ export function Projects({ dict }: ProjectsProps) {
     });
   };
 
+  const [dragging, setDragging] = useState(false);
+  const drag = useRef({ active: false, startX: 0, startScroll: 0, moved: false });
+
+  const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType !== "mouse" || e.button !== 0 || !trackRef.current) return;
+    drag.current = {
+      active: true,
+      startX: e.clientX,
+      startScroll: trackRef.current.scrollLeft,
+      moved: false,
+    };
+  };
+
+  const onPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    const el = trackRef.current;
+    if (!drag.current.active || !el) return;
+    const delta = e.clientX - drag.current.startX;
+    if (!drag.current.moved && Math.abs(delta) > 5) {
+      drag.current.moved = true;
+      setDragging(true);
+      el.setPointerCapture(e.pointerId);
+    }
+    if (drag.current.moved) el.scrollLeft = drag.current.startScroll - delta;
+  };
+
+  const endDrag = (e: React.PointerEvent<HTMLDivElement>) => {
+    const el = trackRef.current;
+    if (!drag.current.active || !el) return;
+    const wasDragging = drag.current.moved;
+    drag.current.active = false;
+    if (!wasDragging) return;
+    if (el.hasPointerCapture(e.pointerId)) el.releasePointerCapture(e.pointerId);
+    setDragging(false);
+    const step = getStep();
+    if (step) {
+      const max = el.scrollWidth - el.clientWidth;
+      el.scrollTo({
+        left: Math.min(Math.round(el.scrollLeft / step) * step, max),
+        behavior: "smooth",
+      });
+    }
+  };
+
   const scrollToStop = (index: number) => {
     trackRef.current?.scrollTo({ left: index * getStep(), behavior: "smooth" });
   };
@@ -77,16 +120,28 @@ export function Projects({ dict }: ProjectsProps) {
         <div
           ref={trackRef}
           onScroll={updateEdges}
+          onPointerDown={onPointerDown}
+          onPointerMove={onPointerMove}
+          onPointerUp={endDrag}
+          onPointerCancel={endDrag}
+          onClickCapture={(e) => {
+            if (drag.current.moved) {
+              e.preventDefault();
+              e.stopPropagation();
+              drag.current.moved = false;
+            }
+          }}
           tabIndex={0}
           role="region"
           aria-roledescription="carousel"
           aria-label={dict.heading}
-          className="
-            flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth
+          className={`
+            flex gap-6 overflow-x-auto
+            ${dragging ? "cursor-grabbing select-none" : "snap-x snap-mandatory scroll-smooth sm:cursor-grab"}
             -mx-4 px-10 sm:mx-0 sm:px-0 py-2 pb-4
             [scrollbar-width:none] [&::-webkit-scrollbar]:hidden
             [&>article:first-child]:ml-auto [&>article:last-child]:mr-auto
-          "
+          `}
         >
           {dict.items.map((project) => (
             <article
