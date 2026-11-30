@@ -140,7 +140,7 @@ export function TechStack({ dict }: TechStackProps) {
                                 <ul
                                     className="flex flex-wrap gap-2"
                                     role="list"
-                                    aria-label={`${category.label} Skills`}
+                                    aria-label={`${category.label} ${dict.skillsLabel}`}
                                 >
                                     {category.skills.map((skill) => {
                                         const iconUrl = TECH_ICONS[skill];

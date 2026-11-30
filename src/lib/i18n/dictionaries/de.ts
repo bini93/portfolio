@@ -27,6 +27,7 @@ const de: Dictionary = {
         paragraph2:
             "Davor war ich als Software-Entwickler bei Weber Maschinenbau tätig, wo ich in produktionskritischen Umgebungen HMI-Anwendungen für Schneid- und Verpackungsmaschinen im IoT- und Embedded-Bereich entwickelt sowie Echtzeit-Dashboards zur Darstellung von Maschinendaten konzipiert habe.",
         location: "Hamburg",
+        imageAlt: "Porträtfoto von Endashaw Biniam Tessema",
         locationLabel: "Standort",
         emailLabel: "E-Mail",
         available: "Offen für neue Projekte",
@@ -34,6 +35,7 @@ const de: Dictionary = {
     },
 
     techStack: {
+        skillsLabel: "Skills",
         heading: "Tech Stack",
         categories: [
             {
@@ -128,7 +130,9 @@ const de: Dictionary = {
 
     projects: {
         heading: "Projekte",
+        technologiesLabel: "Verwendete Technologien",
         previous: "Vorherige Projekte",
+        slideLabel: "Projekt",
         next: "Nächste Projekte",
         items: [
             {
@@ -303,6 +307,7 @@ const de: Dictionary = {
 
     footer: {
         tagline: "Gebaut mit Next.js, TypeScript & Tailwind CSS.",
+        legalNav: "Rechtliche Links",
         copyright: "Endashaw Biniam Tessema",
         links: {
             impressum: "Impressum",
@@ -369,6 +374,9 @@ const de: Dictionary = {
         skipToMain: "Zum Hauptinhalt springen",
         openMenu: "Navigationsmenü öffnen",
         closeMenu: "Navigationsmenü schließen",
+        quickNav: "Schnellnavigation",
+        mainNav: "Navigation",
+        mobileNav: "Mobile Navigation",
         switchLanguage: "Sprache wechseln",
         currentLanguage: "Aktuelle Sprache: Deutsch",
         github: "GitHub Profil von Endashaw Biniam Tessema (öffnet in neuem Tab)",

@@ -42,7 +42,7 @@ export function About({ dict }: AboutProps) {
             <div className="relative w-full aspect-[4/3] overflow-hidden">
               <Image
                 src={profileImage2}
-                alt="Porträtfoto von Endashaw Biniam Tessema"
+                alt={dict.imageAlt}
                 fill
                 className="object-cover object-top"
                 sizes="(max-width: 1024px) 100vw, 50vw"

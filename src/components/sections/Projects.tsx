@@ -12,12 +12,26 @@ export function Projects({ dict }: ProjectsProps) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [canPrev, setCanPrev] = useState(false);
   const [canNext, setCanNext] = useState(true);
+  const [stops, setStops] = useState(dict.items.length);
+  const [active, setActive] = useState(0);
+
+  const getStep = () => {
+    const el = trackRef.current;
+    const card = el?.querySelector("article");
+    if (!el || !card) return 0;
+    const gap = parseFloat(getComputedStyle(el).columnGap) || 0;
+    return card.clientWidth + gap;
+  };
 
   const updateEdges = useCallback(() => {
     const el = trackRef.current;
-    if (!el) return;
+    const step = getStep();
+    if (!el || !step) return;
+    const max = el.scrollWidth - el.clientWidth;
     setCanPrev(el.scrollLeft > 4);
-    setCanNext(el.scrollLeft + el.clientWidth < el.scrollWidth - 4);
+    setCanNext(el.scrollLeft < max - 4);
+    setStops(Math.max(1, Math.round(max / step) + 1));
+    setActive(Math.min(Math.round(el.scrollLeft / step), Math.round(max / step)));
   }, []);
 
   useEffect(() => {
@@ -27,18 +41,18 @@ export function Projects({ dict }: ProjectsProps) {
   }, [updateEdges]);
 
   const scrollByCard = (direction: 1 | -1) => {
-    const el = trackRef.current;
-    const card = el?.querySelector("article");
-    if (!el || !card) return;
-    const gap = parseFloat(getComputedStyle(el).columnGap) || 0;
-    el.scrollBy({
-      left: direction * (card.clientWidth + gap),
+    trackRef.current?.scrollBy({
+      left: direction * getStep(),
       behavior: "smooth",
     });
   };
 
+  const scrollToStop = (index: number) => {
+    trackRef.current?.scrollTo({ left: index * getStep(), behavior: "smooth" });
+  };
+
   const arrowClass = `
-    hidden sm:flex items-center justify-center w-10 h-10 rounded-full
+    flex items-center justify-center w-10 h-10 rounded-full
     border border-border bg-surface text-text-primary
     hover:border-accent/60 hover:text-accent
     disabled:opacity-30 disabled:pointer-events-none
@@ -58,26 +72,6 @@ export function Projects({ dict }: ProjectsProps) {
             </span>
             {dict.heading}
           </h2>
-          <div className="flex gap-2">
-            <button
-              type="button"
-              className={arrowClass}
-              onClick={() => scrollByCard(-1)}
-              disabled={!canPrev}
-              aria-label={dict.previous}
-            >
-              <span aria-hidden="true">←</span>
-            </button>
-            <button
-              type="button"
-              className={arrowClass}
-              onClick={() => scrollByCard(1)}
-              disabled={!canNext}
-              aria-label={dict.next}
-            >
-              <span aria-hidden="true">→</span>
-            </button>
-          </div>
         </div>
 
         <div
@@ -85,10 +79,11 @@ export function Projects({ dict }: ProjectsProps) {
           onScroll={updateEdges}
           tabIndex={0}
           role="region"
+          aria-roledescription="carousel"
           aria-label={dict.heading}
           className="
             flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth
-            -mx-4 px-4 sm:mx-0 sm:px-0 py-2 pb-4
+            -mx-4 px-10 sm:mx-0 sm:px-0 py-2 pb-4
             [scrollbar-width:none] [&::-webkit-scrollbar]:hidden
             [&>article:first-child]:ml-auto [&>article:last-child]:mr-auto
           "
@@ -98,8 +93,8 @@ export function Projects({ dict }: ProjectsProps) {
               key={project.number}
               aria-labelledby={`project-${project.number}-title`}
               className="
-                group relative flex flex-col flex-none snap-start
-                w-[85%] sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-3rem)/3)]
+                group relative flex flex-col flex-none snap-center sm:snap-start
+                w-[calc(100vw-5rem)] sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-3rem)/3)]
                 bg-surface rounded-xl border border-border p-6
                 hover:border-accent/50
                 hover:shadow-[0_16px_40px_rgba(59,130,246,0.1)]
@@ -146,7 +141,7 @@ export function Projects({ dict }: ProjectsProps) {
                 <ul
                   className="flex flex-wrap gap-1.5"
                   role="list"
-                  aria-label="Verwendete Technologien"
+                  aria-label={dict.technologiesLabel}
                 >
                   {project.tags.map((tag) => (
                     <li
@@ -164,6 +159,48 @@ export function Projects({ dict }: ProjectsProps) {
               </footer>
             </article>
           ))}
+        </div>
+
+        <div className="mt-6 flex items-center justify-center gap-4">
+          <button
+            type="button"
+            className={arrowClass}
+            onClick={() => scrollByCard(-1)}
+            disabled={!canPrev}
+            aria-label={dict.previous}
+          >
+            <span aria-hidden="true">←</span>
+          </button>
+          <div className="flex items-center gap-1">
+            {Array.from({ length: stops }, (_, i) => (
+              <button
+                key={i}
+                type="button"
+                onClick={() => scrollToStop(i)}
+                aria-label={`${dict.slideLabel} ${i + 1}`}
+                aria-current={i === active ? "true" : undefined}
+                className="group/dot flex h-8 w-6 items-center justify-center"
+              >
+                <span
+                  aria-hidden="true"
+                  className={`block h-2 rounded-full transition-all duration-200 ${
+                    i === active
+                      ? "w-6 bg-accent"
+                      : "w-2 bg-text-secondary/50 group-hover/dot:bg-accent/70"
+                  }`}
+                />
+              </button>
+            ))}
+          </div>
+          <button
+            type="button"
+            className={arrowClass}
+            onClick={() => scrollByCard(1)}
+            disabled={!canNext}
+            aria-label={dict.next}
+          >
+            <span aria-hidden="true">→</span>
+          </button>
         </div>
       </div>
     </SectionWrapper>

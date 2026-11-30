@@ -128,7 +128,7 @@ export function Header({ navDict, a11yDict, locale }: HeaderProps) {
       {/* ── DOT NAVIGATION — Desktop only, right side ────────── */}
       {isOnePager && (
         <nav
-          aria-label="Schnellnavigation"
+          aria-label={a11yDict.quickNav}
           className="hidden lg:flex flex-col items-end gap-4 fixed right-6 top-1/2 -translate-y-1/2 z-20"
         >
           {navLinks.map(({ href, label, id }) => {
@@ -167,6 +167,8 @@ export function Header({ navDict, a11yDict, locale }: HeaderProps) {
         navLinks={navLinks}
         locale={locale}
         closeLabel={a11yDict.closeMenu}
+        drawerLabel={a11yDict.mainNav}
+        navLabel={a11yDict.mobileNav}
         switchLanguageLabel={a11yDict.switchLanguage}
         currentLanguageLabel={a11yDict.currentLanguage}
         socialLinks={SOCIAL_LINKS}

@@ -23,6 +23,7 @@ export interface AboutDict {
     location: string;
     locationLabel: string;
     emailLabel: string;
+    imageAlt: string;
     available: string;
     availableLabel: string;
 }
@@ -34,6 +35,7 @@ export interface TechCategory {
 
 export interface TechStackDict {
     heading: string;
+    skillsLabel: string;
     categories: TechCategory[];
 }
 
@@ -61,7 +63,9 @@ export interface ProjectItem {
 
 export interface ProjectsDict {
     heading: string;
+    technologiesLabel: string;
     previous: string;
+    slideLabel: string;
     next: string;
     items: ProjectItem[];
 }
@@ -69,6 +73,7 @@ export interface ProjectsDict {
 export interface FooterDict {
     tagline: string;
     copyright: string;
+    legalNav: string;
     links: {
         impressum: string;
         datenschutz: string;
@@ -110,6 +115,9 @@ export interface AccessibilityDict {
     skipToMain: string;
     openMenu: string;
     closeMenu: string;
+    quickNav: string;
+    mainNav: string;
+    mobileNav: string;
     switchLanguage: string;
     currentLanguage: string;
     github: string;

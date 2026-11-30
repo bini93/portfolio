@@ -22,6 +22,8 @@ interface MobileDrawerProps {
   navLinks: NavLink[];
   locale: Locale;
   closeLabel: string;
+  drawerLabel: string;
+  navLabel: string;
   switchLanguageLabel: string;
   currentLanguageLabel: string;
   socialLinks: SocialLink[];
@@ -31,6 +33,8 @@ export function NavDrawer({
   navLinks,
   locale,
   closeLabel,
+  drawerLabel,
+  navLabel,
   switchLanguageLabel,
   currentLanguageLabel,
   socialLinks,
@@ -112,7 +116,7 @@ export function NavDrawer({
             id="nav-drawer"
             role="dialog"
             aria-modal="true"
-            aria-label="Navigation"
+            aria-label={drawerLabel}
             initial={{ x: "100%" }}
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
@@ -145,7 +149,7 @@ export function NavDrawer({
             </div>
 
             {/* Nav links */}
-            <nav aria-label="Mobile Navigation" className="px-4 py-6 flex-1 overflow-y-auto">
+            <nav aria-label={navLabel} className="px-4 py-6 flex-1 overflow-y-auto">
               <ul className="space-y-1" role="list">
                 {navLinks.map(({ href, label, id }, index) => {
                   const isActive = activeSection === id;

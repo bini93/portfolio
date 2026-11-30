@@ -23,6 +23,7 @@ jest.mock("next/link", () => {
 const footerDict: FooterDict = {
   tagline: "Gebaut mit Next.js, TypeScript & Tailwind CSS.",
   copyright: "Endashaw Biniam Tessema",
+  legalNav: "Rechtliche Links",
   links: { impressum: "Impressum", datenschutz: "Datenschutz" },
   social: { github: "GitHub Profil", linkedin: "LinkedIn Profil", email: "E-Mail" },
 };
